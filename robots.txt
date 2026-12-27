@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kokokikoko128.github.io/frog-study-planner/sitemap.xml
+
